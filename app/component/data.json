@@ -1,0 +1,28 @@
+[
+    {
+    "id": 1,
+    "name": "movie/tv series website ",
+    "link": "https://dams-movie-website.vercel.app/",
+    "image": "/Images/moviewebsite.png"
+    },
+
+{
+    "id": 2,
+    "name": "food/receipe webiste",
+    "link": "https://dams-food-websites.vercel.app/",
+    "image": "/Images/foodweb.png"
+},
+{
+    "id": 3,
+    "name": "where to buy and sell crypto currrency",
+    "link": "https://bossvnn.vercel.app/",
+    "image":"/Images/bosssvnn.png"
+},
+{
+        "id": 4,
+    "name": "where too get  your id card and where too buy your printers",
+    "link": "https://www.mc-fidel.com.ng/",
+    "image":"/Images/mcfidel.png"
+}
+
+]
