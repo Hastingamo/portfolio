@@ -2,8 +2,23 @@
 import data from "../component/data.json";
 import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
+import {useState} from "react";
+  const categories = ["All", "ongoing", "completed"];
+
+const focusRing =
+  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10151C]";
+
+  const countFor = (cat) =>
+  cat === "All" ? data.length : data.filter((i) => i.category === cat).length;
+
 
 function ProjectUi() {
+   const [selectedCategory, setSelectedCategory] = useState("All");
+
+  const filtered =
+    selectedCategory === "All"
+      ? data
+      : data.filter((item) => item.category === selectedCategory);
   const reduce = useReducedMotion();
 
   const container = {
@@ -41,6 +56,28 @@ className="mx-auto mb-14 flex max-w-2xl flex-col items-center text-center md:mb-
           >
             Start a project
           </a>
+<nav aria-label="Product categories" mt-4 className="border-b border-[#D9DEE2]">
+        <div className="mx-auto flex max-w-6xl flex-wrap gap-2 px-4 py-4 sm:gap-3 sm:px-6 sm:py-5">
+          {categories.map((cat) => {
+            const active = selectedCategory === cat;
+            return (
+              <button
+                key={cat}
+                type="button"
+                aria-pressed={active}
+                onClick={() => setSelectedCategory(cat)}
+                className={`rounded-full border px-4 py-1.5 text-sm font-semibold transition sm:px-5 sm:py-2 sm:text-base ${
+                  active
+                    ? "border-[#FFC400] bg-[#FFC400] text-black"
+                    : "border-[#10151C] text-[#10151C] hover:border-[#FFC400] hover:bg-[#FFC400]"
+                } ${focusRing}`}
+              >
+                {cat} ({countFor(cat)})
+              </button>
+            );
+          })}
+        </div>
+      </nav>
         </motion.header>
 
         <motion.ul
@@ -49,7 +86,7 @@ className="mx-auto mb-14 flex max-w-2xl flex-col items-center text-center md:mb-
           animate="visible"
           className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
         >
-          {data.map((project) => (
+          {filtered.map((project) => (
             <motion.li
               key={project.name}
               variants={item}
@@ -66,7 +103,7 @@ className="mx-auto mb-14 flex max-w-2xl flex-col items-center text-center md:mb-
               </div>
 
               <div className="flex items-center justify-between gap-4 p-5">
-                <h2 className="text-lg font-medium capitalize">
+                <h2 className="text-lg font-medium capitalize text-black">
                   {project.name}
                 </h2>
 
@@ -76,7 +113,7 @@ className="mx-auto mb-14 flex max-w-2xl flex-col items-center text-center md:mb-
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Visit ${project.name} (opens in a new tab)`}
-                    className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-slate-950 transition hover:text-black after:absolute after:inset-0 after:content-[''] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-400"
+                    className="inline-flex shrink-0 items-center gap-1.5 text-sm font-medium text-black transition hover:text-black after:absolute after:inset-0 after:content-[''] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-400"
                   >
                     Visit site
                     <svg

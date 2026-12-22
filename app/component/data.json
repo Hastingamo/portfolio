@@ -3,26 +3,39 @@
     "id": 1,
     "name": "movie/tv series website ",
     "link": "https://dams-movie-website.vercel.app/",
-    "image": "/Images/moviewebsite.png"
+    "image": "/Images/moviewebsite.png",
+        "category" : "completed"
     },
 
 {
     "id": 2,
     "name": "food/receipe webiste",
     "link": "https://dams-food-websites.vercel.app/",
-    "image": "/Images/foodweb.png"
+    "image": "/Images/foodweb.png",
+        "category" : "completed"
+
 },
 {
     "id": 3,
     "name": "where to buy and sell crypto currrency",
     "link": "https://bossvnn.vercel.app/",
-    "image":"/Images/bosssvnn.png"
+    "image":"/Images/bosssvnn.png",
+        "category" : "completed"
+
 },
 {
         "id": 4,
     "name": "where too get  your id card and where too buy your printers",
     "link": "https://www.mc-fidel.com.ng/",
-    "image":"/Images/mcfidel.png"
+    "image":"/Images/mcfidel.png",
+    "category" : "completed"
+},
+{
+        "id": 5,
+    "name": "where to live crypto price with there chart",
+    "link": "https://crypto-website-sand-eight.vercel.app/",
+    "image":"/Images/dammm.png",
+    "category" : "ongoing"
 }
 
 ]
