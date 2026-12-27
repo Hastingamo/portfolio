@@ -69,7 +69,7 @@ className="mx-auto mb-14 flex max-w-2xl flex-col items-center text-center md:mb-
                 className={`rounded-full border px-4 py-1.5 text-sm font-semibold transition sm:px-5 sm:py-2 sm:text-base ${
                   active
                     ? "border-[#FFC400] bg-[#FFC400] text-black"
-                    : "border-[#10151C] text-[#10151C] hover:border-[#FFC400] hover:bg-[#FFC400]"
+                    : "border-[#10151C] text-white hover:border-[#FFC400] hover:bg-[#FFC400]"
                 } ${focusRing}`}
               >
                 {cat} ({countFor(cat)})

@@ -9,9 +9,9 @@ const links = [
     { href: "/#services", label: "Services" },
     { href: "/#about", label: "about" },
   { href: "/Project", label: "Project" },
-  { href: "/Signup", label: "Contact"},          
-  // { href: "/Company", label: "Company"},
-  // { href: "/Appointment", label: "Appointment"},
+  { href: "/Contact", label: "Contact"},          
+  // { href: "/Signup", label: "Signup"},
+  { href: "/Appointment", label: "Appointment"},
 ];
 
 function Headers() {
