@@ -12,6 +12,8 @@ const links = [
   { href: "/Contact", label: "Contact"},          
   // { href: "/Signup", label: "Signup"},
   { href: "/Appointment", label: "Appointment"},
+    { href: "/Admin", label: "Admin"},
+
 ];
 
 function Headers() {
