@@ -102,7 +102,7 @@ className="mx-auto mb-14 flex max-w-2xl flex-col items-center text-center md:mb-
                 />
               </div>
 
-              <div className="flex items-center justify-between gap-4 p-5">
+              <div className="flex flex-col items-center justify-between gap-4 p-5">
                 <h2 className="text-lg font-medium capitalize text-black">
                   {project.name}
                 </h2>

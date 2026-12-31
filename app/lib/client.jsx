@@ -9,6 +9,6 @@ import { createBrowserClient } from "@supabase/ssr"
 // export const supabase = createBrowserClient(supabaseUrl, supabaseAnonKey)
 
 export const supabase = createBrowserClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'placeholder'
+    process.env.SUPABASE_URL || "https://placeholder.supabase.co",
+    process.env.SUPABASE_ANON_KEY || "placeholder",
 )
